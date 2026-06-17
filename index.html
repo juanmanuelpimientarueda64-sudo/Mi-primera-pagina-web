@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personas Importantes</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema">
+        <span class="theme-icon">🌙</span>
+    </button>
+
+    <div class="hero">
+        <div class="particles-container" id="particles"></div>
+        <h1>
+            <span class="typed-text" id="typedText"></span>
+            <span class="cursor">|</span>
+        </h1>
+        <p class="hero-subtitle">Un espacio dedicado a quienes han marcado mi vida con amor, apoyo y momentos inolvidables</p>
+        <div class="tech-stack">
+            <div class="tech-badge">HTML</div>
+            <div class="tech-badge">CSS</div>
+            <div class="tech-badge">JavaScript</div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Descubre más</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </div>
+
+    <div class="container">
+        <h2 class="section-title">Sobre este Proyecto</h2>
+
+        <div class="content-card">
+            <h3>Descripción del Proyecto</h3>
+            <p>
+                Esta es una página web dedicada a las personas importantes en mi vida.
+                Un espacio digital donde expreso mi gratitud y reconocimiento a través de
+                una interfaz elegante, sobria y emotiva.
+            </p>
+            <p>
+                Cada persona tiene su propia historia, su propio impacto en mi vida,
+                y esta página es mi forma de decir "gracias" de una manera especial y permanente.
+            </p>
+        </div>
+
+        <h2 class="section-title">Galería de Personas</h2>
+        <p style="text-align:center;color:var(--text-secondary);margin-bottom:20px;transition: color 0.4s ease;">
+            Haz clic en cada tarjeta para leer el mensaje completo
+        </p>
+        <div class="gallery-grid" id="galleryGrid"></div>
+
+        <h2 class="section-title">Estructura del Sitio</h2>
+
+        <div class="feature-grid">
+            <div class="feature-item">
+                <h4>1. Bienvenida</h4>
+                <p>Al ingresar a la página, una bienvenida elegante da espacio al contenido, explicando el propósito de este sitio con palabras sinceras.</p>
+            </div>
+            <div class="feature-item">
+                <h4>2. Galería de Personas</h4>
+                <p>Fotos de cada persona especial, acompañadas de un texto personalizado agradeciendo por todo lo que han hecho por mí.</p>
+            </div>
+            <div class="feature-item">
+                <h4>3. Botón Interactivo</h4>
+                <p>Un botón que dice "Los quiero" que, al presionarlo, revela un corazón como símbolo de amor y agradecimiento.</p>
+            </div>
+        </div>
+
+        <h2 class="section-title">Diseño Visual</h2>
+
+        <div class="content-card">
+            <h3>Paleta de Colores</h3>
+            <p>
+                <strong>Colores apagados y elegantes:</strong> Principalmente grises, desde tonos oscuros
+                hasta claros, creando un ambiente sofisticado y atemporal. Este estilo minimalista
+                permite que el contenido y las emociones sean el verdadero protagonista.
+            </p>
+            <p>
+                <strong>Modo oscuro incluido:</strong> Cambia entre tema claro y oscuro con el botón en la esquina superior derecha.
+            </p>
+        </div>
+
+        <div class="content-card">
+            <h3>Función Especial</h3>
+            <p>
+                La función principal es la interactividad del botón "Los quiero". Al hacer clic,
+                aparece un corazón animado, corazones flotantes, confeti de colores y un contador
+                que lleva la cuenta de cuántas veces has expresado tu cariño.
+            </p>
+        </div>
+
+        <div class="button-container">
+            <button id="loveButton">Los quiero ❤️</button>
+            <p class="click-counter">Has dicho "Los quiero" <span id="clickCount">0</span> veces</p>
+            <div id="heartDisplay">❤️</div>
+        </div>
+
+        <h2 class="section-title">Organización de Archivos</h2>
+
+        <div class="content-card">
+            <h3>Estructura del Proyecto</h3>
+            <p>
+                Todo el código está organizado en una carpeta principal llamada "index",
+                conteniendo los archivos HTML, CSS y JavaScript de manera estructurada y profesional.
+            </p>
+            <div class="code-block">
+                index/<br>
+                ├── index.html<br>
+                ├── styles.css<br>
+                └── script.js
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal" id="modalContent"></div>
+    </div>
+
+    <canvas id="confettiCanvas"></canvas>
+
+    <button class="scroll-top" id="scrollTop" aria-label="Volver arriba">⬆</button>
+
+    <div class="footer">
+        <p>Hecho con <span class="footer-heart">❤</span> amor y dedicación</p>
+        <p>Creado por Pimienta • HTML, CSS & JavaScript</p>
+        <p style="margin-top:10px;opacity:0.7;">Proyecto: Personas Importantes</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
